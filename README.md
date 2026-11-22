@@ -2,6 +2,8 @@
 
 A responsive personal portfolio featuring Her Voice, Barwaaqo Electronics, and Haven Hotel Management, with an About me section, GitHub profile portrait, contact links, and the Meta Full Stack Developer certificate.
 
+**[View the live portfolio](https://hafsaztudio.github.io/hafsa-saleban-portfolio/)**
+
 ## Languages and tools
 
 The portfolio itself uses **HTML, CSS, and JavaScript**. It does not require React or Next.js. Those technologies appear in the showcased projects and personal toolbox. **Node.js** runs the local development server through npm.
@@ -32,6 +34,10 @@ npm run dev
 Open the Local URL printed in the terminal: [http://127.0.0.1:5173](http://127.0.0.1:5173). Edit files in `dist/` and refresh the browser to see your changes. Press **Ctrl+C** to stop the server.
 
 There are no third-party application dependencies or build steps. Any static host can serve `dist/` directly.
+
+## Deployment
+
+GitHub Pages hosts the portfolio. Pushing to `main` automatically publishes `dist/` using the deployment workflow. You can also run **Deploy portfolio to GitHub Pages** manually from the repository's Actions tab.
 
 ## Files
 

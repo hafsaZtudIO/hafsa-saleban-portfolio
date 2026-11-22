@@ -2,6 +2,12 @@
 
 A responsive personal portfolio featuring Her Voice, Barwaaqo Electronics, and Haven Hotel Management, with an About me section, GitHub profile portrait, contact links, and the Meta Full Stack Developer certificate.
 
+## Languages and tools
+
+The portfolio itself uses **HTML, CSS, and JavaScript**. It does not require React or Next.js. Those technologies appear in the showcased projects and personal toolbox. **Node.js** runs the local development server through npm.
+
+The `.gitattributes` file includes the hand-authored files in `dist/` in GitHub's language statistics.
+
 ## Features
 
 - Charcoal, lilac, and sage design with custom SVG artwork and a capital H hero initial
@@ -14,13 +20,18 @@ A responsive personal portfolio featuring Her Voice, Barwaaqo Electronics, and H
 
 ## Run locally
 
-Serve the `dist/` directory with a static web server, for example:
+Install Node.js 22 or later, then run:
 
 ```sh
-npx serve dist
+git clone https://github.com/hafsaZtudIO/hafsa-saleban-portfolio.git
+cd hafsa-saleban-portfolio
+npm install
+npm run dev
 ```
 
-No build step or application dependencies are required.
+Open the Local URL printed in the terminal: [http://127.0.0.1:5173](http://127.0.0.1:5173). Edit files in `dist/` and refresh the browser to see your changes. Press **Ctrl+C** to stop the server.
+
+There are no third-party application dependencies or build steps. Any static host can serve `dist/` directly.
 
 ## Files
 
@@ -28,6 +39,8 @@ No build step or application dependencies are required.
 - `dist/style.css` and `dist/assets.css` — design and responsive styles
 - `dist/script.js` — project dialogs, email copy, and motion enhancements
 - `dist/assets/` — the profile photo, certificate preview, and original Full Stack certificate
+- `scripts/dev.mjs` — local development server started by `npm run dev`
+- `package.json` — npm commands and Node.js requirement
 
 ## Contact
 

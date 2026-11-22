@@ -1,0 +1,14 @@
+{
+  "name": "hafsa-saleban-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hafsa Saleban's HTML, CSS, and JavaScript portfolio",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

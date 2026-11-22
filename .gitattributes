@@ -1,0 +1,6 @@
+# dist contains the hand-authored website source, not generated or vendor code.
+dist/** linguist-vendored=false linguist-generated=false
+dist/*.html linguist-detectable=true
+dist/*.css linguist-detectable=true
+dist/*.js linguist-detectable=true
+dist/assets/** linguist-detectable=false

@@ -1,4 +1,4 @@
-# Hafsa Saleban 
+# Hafsa Saleban Portfolio
 
 A responsive personal portfolio featuring Her Voice, Barwaaqo Electronics, and Haven Hotel Management, with an About me section, GitHub profile portrait, contact links, and the Meta Full Stack Developer certificate.
 

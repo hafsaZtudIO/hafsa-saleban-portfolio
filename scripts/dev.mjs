@@ -12,6 +12,8 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) {
 const types = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
   '.js': 'text/javascript; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.jpg': 'image/jpeg',
@@ -35,7 +37,7 @@ const server = createServer(async (request, response) => {
     response.writeHead(400).end('Invalid URL');
     return;
   }
-  const target = resolve(base, '.' + (pathname === '/' ? '/index.html' : pathname));
+  const target = resolve(base, '.' + (pathname.endsWith('/') ? pathname + 'index.html' : pathname));
   if (!target.startsWith(base + sep) || pathname.split(/[\\/]/).some(part => part.startsWith('.'))) {
     response.writeHead(404).end('Not found');
     return;
@@ -62,3 +64,4 @@ server.on('error', error => {
 server.listen(port, '127.0.0.1', () => {
   console.log(`\n  Hafsa Saleban Portfolio\n  Local: http://127.0.0.1:${port}\n\n  Edit files in dist/ and refresh your browser to see changes.\n  Press Ctrl+C to stop.\n`);
 });
+

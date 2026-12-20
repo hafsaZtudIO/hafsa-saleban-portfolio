@@ -313,3 +313,12 @@ h2 em{font:italic 1.18em/1.05 var(--serif);letter-spacing:-.025em;color:#a72b5c}
  #work .spotlights .artwork{height:clamp(215px,60vw,460px)}
  #work .card-actions .text-button{padding:12px 15px}
 }
+
+#work .garaad .card-actions{justify-content:flex-start;gap:18px}
+#work .garaad .card-actions .demo-launch{background:#a91e57;color:#fff;text-decoration:none;border-radius:40px;padding:12px 19px;font:600 .91rem/1.3 var(--sans)}
+#work .garaad .card-actions .demo-launch:hover{background:#80143f}
+#work .garaad .card-actions .demo-launch:after{content:none}
+#work .garaad .card-actions .text-button{background:none;color:#251b22;padding:10px 0}
+#work .garaad .card-actions .text-button:hover{text-decoration:underline}
+#work .garaad .card-actions .under-link{margin-left:auto}
+@media(max-width:480px){#work .garaad .card-actions{gap:10px}#work .garaad .card-actions .under-link{margin-left:0}}

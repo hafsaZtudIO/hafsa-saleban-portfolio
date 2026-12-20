@@ -1,6 +1,6 @@
 # Hafsa Saleban Portfolio
 
-A responsive personal portfolio featuring GaraadAI, Her Voice, Barwaaqo Electronics, Haven Hotel Management, and [Blood Bank Donation](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) ([Live Demo](https://hafsa-blood-bank-demo.vercel.app/) with fictional records), with an About me section, personal portrait, contact links, and five Meta certificates.
+A responsive personal portfolio featuring GaraadAI, Her Voice, Barwaaqo Electronics, and [Blood Bank Donation](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) ([Live Demo](https://hafsa-blood-bank-demo.vercel.app/) with fictional records), with an About me section, personal portrait, contact links, and five Meta certificates.
 
 **[View the live portfolio](https://hafsaztudio.github.io/hafsa-saleban-portfolio/)**
 

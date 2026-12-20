@@ -322,3 +322,7 @@ h2 em{font:italic 1.18em/1.05 var(--serif);letter-spacing:-.025em;color:#a72b5c}
 #work .garaad .card-actions .text-button:hover{text-decoration:underline}
 #work .garaad .card-actions .under-link{margin-left:auto}
 @media(max-width:480px){#work .garaad .card-actions{gap:10px}#work .garaad .card-actions .under-link{margin-left:0}}
+
+#work .blood-project .blood-live{order:-1;background:#8a2049;color:white;padding:12px 19px;font:600 .91rem/1.3 var(--sans);border-radius:32px;text-decoration:none}
+#work .blood-project .blood-live:after{content:none}
+#work .blood-project .blood-live:hover{background:#661633}

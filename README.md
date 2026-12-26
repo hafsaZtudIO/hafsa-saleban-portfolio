@@ -1,6 +1,6 @@
 # Hafsa Saleban Portfolio
 
-A responsive personal portfolio featuring GaraadAI, Her Voice, Barwaaqo Electronics, and [Blood Bank Donation](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) ([Live Demo](https://hafsa-blood-bank-demo.vercel.app/) with fictional records), with an About me section, personal portrait, contact links, and five Meta certificates.
+A responsive personal portfolio featuring GaraadAI, Her Voice, Barwaaqo Electronics, and [Blood Bank Donation](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) ([Open app](https://hafsa-blood-bank.vercel.app/) · Use synthetic records only), with an About me section, personal portrait, contact links, and five Meta certificates.
 
 **[View the live portfolio](https://hafsaztudio.github.io/hafsa-saleban-portfolio/)**
 
@@ -15,7 +15,7 @@ The `.gitattributes` file includes the hand-authored files in `dist/` in GitHub'
 - Personal clothing-inspired palette: fuchsia, charcoal, ivory, and muted gold, with an editorial portrait layout
 - Project filters, case study dialogs, and active-section navigation
 - Responsive layouts, keyboard navigation, and reduced-motion support
-- Project details with source links and the Barwaaqo live demo
+- Project details with source links and live Vercel applications
 - Five always-visible Meta certificate previews before college honors, with Coursera verification links and the original Full Stack PDF
 - College recognition among 2,800+ students with a graduation photograph
 - Rotating Full Stack Developer / Software Engineering Student role line
